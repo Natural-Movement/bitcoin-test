@@ -1,4 +1,4 @@
-# Python UV Starter
+python --version# Python UV Starter
 
 This is a simple Python [uv](https://docs.astral.uv) starter in Firebase Studio.
 
